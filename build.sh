@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# El proyecto de Vercel está configurado con framework "Other", build
+# Lo ejecuta Cloudflare (wrangler.jsonc) y también Vercel: build
 # `bash build.sh` y output `dist`. La web no tiene dependencias ni
 # compilación: esto solo junta en dist/ lo que hay que publicar, que es lo
 # que esa configuración espera encontrar.

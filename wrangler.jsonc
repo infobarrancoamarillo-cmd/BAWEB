@@ -1,0 +1,9 @@
+{
+  // Web pública de Barranco Amarillo en Cloudflare Workers (archivos estáticos).
+  // `npx wrangler deploy` ejecuta build.sh y publica dist/.
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "barrancoamarillo-web",
+  "compatibility_date": "2026-12-17",
+  "build": { "command": "bash build.sh" },
+  "assets": { "directory": "./dist" }
+}
